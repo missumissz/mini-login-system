@@ -1,0 +1,17 @@
+# macOS
+.DS_Store
+
+# IntelliJ / JetBrains
+.idea/
+*.iml
+
+# Logs
+*.log
+
+# Backend build output
+**/target/
+
+# Frontend dependencies & build output
+**/node_modules/
+**/dist/
+**/.vite/
